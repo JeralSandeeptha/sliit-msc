@@ -3,3 +3,7 @@
 ## Table of Contents
 
 - [Fundamentals of AI](https://github.com/JeralSandeeptha/sliit-fundamentals-of-ai)
+- [Fundamentals of Machine Learning](https://github.com/JeralSandeeptha/sliit-fundamentals-of-machine-learning)
+- [Mathematics for AI]()
+- [Programming for AI](https://github.com/JeralSandeeptha/sliit-introduction-to-python)
+- [Agent Based Systems]()
