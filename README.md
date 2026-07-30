@@ -4,6 +4,6 @@
 
 - [Fundamentals of AI](https://github.com/JeralSandeeptha/sliit-fundamentals-of-ai)
 - [Fundamentals of Machine Learning](https://github.com/JeralSandeeptha/sliit-fundamentals-of-machine-learning)
-- [Mathematics for AI]()
+- [Mathematics for AI](https://github.com/JeralSandeeptha/sliit-mathematics-for-ai)
 - [Programming for AI](https://github.com/JeralSandeeptha/sliit-introduction-to-python)
 - [Agent Based Systems]()
